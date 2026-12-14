@@ -438,7 +438,7 @@
         "isCapital": false,
         "labelRank": 1,
         "styleIndex": 2,
-        "areaWorld": 21279033216335
+        "areaWorld": 21251921765562
       }
     },
     {
@@ -460,7 +460,7 @@
         "isCapital": false,
         "labelRank": 1,
         "styleIndex": 3,
-        "areaWorld": 7915429739138
+        "areaWorld": 7861120224126
       }
     },
     {
@@ -2507,6 +2507,28 @@
         "labelRank": 1,
         "styleIndex": 1,
         "areaWorld": 30440235076
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "country-008-eltmark",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          553.6256177484469,
+          911.152994502416
+        ]
+      },
+      "properties": {
+        "id": "country-008-eltmark",
+        "number": 15,
+        "name": "Эльтмарк",
+        "type": "region",
+        "countryId": "country-008",
+        "isCapital": false,
+        "labelRank": 1,
+        "styleIndex": 0,
+        "areaWorld": 54212441383225
       }
     }
   ]
